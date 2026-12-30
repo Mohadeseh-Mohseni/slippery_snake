@@ -2,6 +2,7 @@ import sys
 
 import pygame
 import random
+import numpy as np
 from sys import exit
 
 class Fruit:
